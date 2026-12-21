@@ -1,78 +1,71 @@
-# Get Started - Webportal 
-## Table of Contents
-- [Get Started - Webportal](#get-started---webportal)
-	- [Table of Contents](#table-of-contents)
-	- [Overview](#overview)
-	- [Developer Registration](#developer-registration)
-	- [Creating a Project](#creating-a-project)
-	- [Finding the Perfect Actor](#finding-the-perfect-actor)
-		- [Module type](#module-type)
-		- [Ethics Level](#ethics-level)
-		- [Order and Download](#order-and-download)
-	- [Next Steps](#next-steps)
+# Get Started with the Lingotion Portal
+
+- [Overview](#overview)
+- [Developer Registration](#developer-registration)
+- [Creating a Project](#creating-a-project)
+- [Finding the Perfect Actor](#finding-the-perfect-actor)
+	- [Model Size](#model-size)
+	- [Ethics Level](#ethics-level)
+- [Ordering and Downloading](#ordering-and-downloading)
+	- [Download from a Project](#download-from-a-project)
+- [Next Steps](#next-steps)
 
 ---
 ## Overview
-This document details a step-by-step guide on how to register as a developer at the Lingotion Developer Portal, as well as how to download _.lingotion_ files for your project.
-This process has three main steps:
-1. Register as a Developer on the [Lingotion Portal](https://portal.lingotion.com).
-2. Create a project
-3. Choose an appropriate actor for your project and download its corresponding _.lingotion_ file.
---- 
+This guide takes you from signing up on the [Lingotion Portal](https://portal.lingotion.com) to having a _.lingotion_ file ready for your game engine, in three steps:
+1. Register as a developer.
+2. Create a project.
+3. Order an actor and download the _.lingotion_ file.
+
+---
 ## Developer Registration
 
-> [!NOTE]
-> For best results, use the Google Chrome browser.
+Sign up on the [Lingotion Portal](https://portal.lingotion.com) with your email address, and confirm it through the verification email.
 
-To download _.lingotion_ files, you must first register as a Developer on the [Lingotion Portal](https://portal.lingotion.com). Upon your first visit you will be asked to sign up using an email address after which a verification email will be sent before the registration process can begin. 
+Next, you will be asked to accept the Lingotion Terms of Service (TOS). Read them carefully, as they are legally binding. The current TOS is always available [here](https://portal.lingotion.com/termsofservice), and whenever it is updated you will be asked to accept the new version at your next login.
 
-The first thing you will see are the Lingotion Terms of Service (TOS). Make sure to read these carefully before accepting as it is a legally binding document. An up-to-date TOS can always be found [here](https://portal.lingotion.com/termsofservice) and on any eventual updates to the TOS you will be notified and asked to accept the revision once more on your next login.
+Then select _Developer_ and fill in your own and your company's information.
 
-Once accepted the first time, the user registration initiates. Check the option for Developer and fill out your and your company's information. This information can be edited later in the user settings. 
+The portal has four main pages:
+- _Projects_ - all your active projects.
+- _Organizations_ - the organizations you have created or are a member of.
+- _Actors_ - all available actors, with their profiles and audio samples.
+- _Pricing_ - current pricing for our actors.
 
-The portal consists of the main pages _My Projects_, _Actors_, _Pricing_ and _User Settings_. 
-- Under _My Projects_ you will find an overview of all your current active projects.  
-- The Actors page allows you to browse all our available actors, read about the actor profile, listen to audio samples and find the perfect fit for your project.
-- Under Pricing you will find up-to-date pricing information for our Actors.
-- Under User Settings you may revise your user information at any time.
-
-
+To change your user information later, open the user menu in the top right corner and select _User Profile_.
 
 ---
 ## Creating a Project
 
-A project is a representation of a game title, and can have multiple actors tied to it. Upon first entry to the _My Projects_ page you will see instructions to guide you through creating your first project. Click on the _Create Project_ button and fill in the title, description, and target development platform.
+A project represents one game title, and can have several actors connected to it. On the _Projects_ page, click _Create Project_ and fill in the project name, an optional description, the owner (_Personal_ or one of your organizations), and the development platform.
 
-![create-project screenshot](./pics/create-project.png?raw=true "create-project screenshot")
+![The Create a New Project dialog](./images/create-project.png)
 
-Once created take care to copy the license key displayed in your project card under the _My Projects_ tab. You will need this later to get started in your choice of game engine (development platform).
+Once the project is created, open it from the _Projects_ page and select _Settings_ in the left menu. Copy the license key shown there: you will need it to validate your engine project and unlock Thespeon.
 
-![license-key screenshot](./pics/license-copy.png?raw=true "license-key screenshot")
+![The License Key panel on the project's Settings page](./images/license-copy.png)
 
 > [!IMPORTANT]
-> The Thespeon Actor may only be used within the game title to which its license applies. For use in several titles you must order the Thespeon Actor to each individual title. You will need the license key shown in your project card to validate your engine project and unlock Thespeon.
-
+> A character may only be used within the game title to which its license applies. To use it in several titles, order the character for each title.
 
 ---
 ## Finding the Perfect Actor
 
-![choose-actor screenshot](./pics/choose-actor.png?raw=true "choose-actor screenshot")
+The _Actors_ page lists all available actors. Each actor card shows a description of the actor and their ethics level.
 
-Lingotion offers a number of different actors, shown by the list of actor cards under the _Actors_ page on the developer portal. The actor cards contain a description of each actor, as well as information about the specific module type and ethics level. 
+![Actor cards on the Actors page](./images/choose-actor.png)
 
-At the bottom of each actor card you will find audio samples for each of their supported languages, generated using that specific Character.
+### Model Size
+Each character is available in up to five model sizes: _**XL**_, _**L**_, _**M**_, _**S**_ and _**XS**_, ranging from about 33 million parameters for _XL_ down to 3.4 million for _XS_. Larger models give higher-quality acting but use more memory and computing power. All sizes run on CPU or GPU, and you choose which sizes to download when you download the character. The intended platforms are:
 
-### Module type
-Each actor has multiple _module types_, corresponding to their intended target platform due to size in memory and computational demand. 
+- _**XL**_ and _**L**_ - PC and console.
+- _**L**_, _**M**_ and _**S**_ - handheld devices such as mobile phones, or games with a smaller memory/computation budget.
+- _**XS**_ - old budget phones, or games with severe restrictions on memory/computation.
 
-Currently, three tiers of module types are available for each Character: _**L**_, _**M**_ and _**XS**_. These provide you an opportunity to select the type which best fit the target platform(s) of your project. For instance, a Character of type _L_ will produce higher quality acting compared to an _XS_ type, at the trade-off of being both larger and more computationally intensive to run in your game. As such, some devices will likely not be able to run the largest modules without notable impact on game performance -- in that case, we recommend trying a different module type. Below are the intended platforms for the currently available module types:
-
-- _**L**_ - for PC and Console
-- _**M**_ - for low-end PC and high-end mobile phones or games with a smaller memory/computation budget.
-- _**XS**_ - for low-end mobile phones or games with severe restrictions on memory/computation.
+If a model affects your game's performance noticeably on a device, try a smaller size.
 
 ### Ethics Level
-Each actor decides one of four different _Ethics Levels_ -- these set restrictions on what game context the Actor may be used in, and must be followed by the licensee. They are in order of strictness, starting with the least strict: 
+Each actor chooses one of four _Ethics Levels_. The level restricts the game contexts the character may be used in, and the licensee must follow it. From least to most strict:
 
 1. **_Liberal_**
 	- Any situation and any type of context.
@@ -81,49 +74,59 @@ Each actor decides one of four different _Ethics Levels_ -- these set restrictio
 	- No major sexual abuse.
 	- No explicit pornographic content or content primarily of a sexual nature.
 3. **_Strict_**
-	- All Characters must follow the United Nations Universal Declaration of Human Rights.
+	- All characters must follow the United Nations Universal Declaration of Human Rights.
 	- No synthesizing of criminal activities that could result in imprisonment under Swedish law if carried out in a real world situation.
 	- No synthesizing of actions, speech, or behavior that are illegal or deemed grossly immoral in a majority of countries in the world.
 	- No racism or anti-religious behavior.
 	- No sexual abuse.
 	- No pornographic content or content primarily of a sexual nature.
 4. _**Case by Case**_
-	- Each Character use must be approved by the Actor.
+	- Each use of the character must be approved by the actor.
+
 > [!IMPORTANT]
-> If you wish to use an actor in a context outside the set Ethics Level, you must first seek approval from the Actor through Lingotion.
-> 
-> Lingotion maintains logs of all requests -- any agreement as such takes precedence over the Lingotion Ethics Policy and the Ethics Level chosen by the actor for that specific project.
-> 
-> Please send all ethics requests to the email: casting@lingotion.com.
-
-### Order and Download
-The available actors may have one of two pricing types:  
-
-- **_Starter_** - Actors have agreed to be available on a free-to-try basis and are completely free to use and play with during development, only incurring a cost once published in a game. These are available to order and download directly in the portal by clicking the Order Now button and following the steps provided. 
-
-- _**Fixed/Flex**_ - Actors must be purchased with a flat fee before use. To use one of these you must first contact the Lingotion Sales department at sales@lingotion.com.
-
-You may find up-to-date pricing numbers under the Pricing tab. 
-
-Upon order you will be asked to select a project to which the actor will be connected, and you will be notified of the Terms of Service applicable to the use of the selected Actor. Once the order has been completed you may download as many instances of the _.lingotion_ file as you need, and these can be shared with your project colleagues within the limits of the Lingotion Terms of Service. 
-
-![select-project screenshot](./pics/select-project.png?raw=true "select-project screenshot")
-
-Before download you will be informed about the contents of the _.lingotion_ file that will be downloaded. 
-
-![confirm-download screenshot](./pics/confirm-download.png?raw=true "confirm-download screenshot")
-
+> To use an actor in a context outside their ethics level, you must first get the actor's approval through Lingotion. Send ethics requests to casting@lingotion.com.
+>
+> Lingotion keeps a record of all requests. An approved request takes precedence over the Lingotion Ethics Policy and the actor's ethics level for that project.
 
 ---
+## Ordering and Downloading
+Characters are licensed per game title, with no per-line or usage fees. There are three pricing types:
 
+- **_Starter_** - Free to use during development; you only pay once you publish a game with the character. Order directly in the portal with the _Order (Starter)_ button on the actor card.
+- _**Flex**_ - A reduced one-time fee per title plus a share of the game's revenue, for less financial risk.
+- _**Fixed**_ - A one-time fee per title with no revenue share, so you keep all the profit from your success.
+
+To order a Flex or Fixed character, contact sales@lingotion.com. Current prices are on the _Pricing_ page. Part of every fee is paid to the actor as royalties.
+
+When you order, you select the project the character will be connected to, and you are shown the Terms of Service that apply to that character.
+
+![Selecting the project for an order](./images/select-project.png)
+
+Next, choose which model sizes to download. Each option shows the model size and version, for example _M - v3.0.1_. Then either:
+- click _Download now_ to download the _.lingotion_ file right away, or
+- click _Add to downloads_ to queue the models and download them later from the _Downloads_ button in the top bar. Models queued for the same project are downloaded together as one _.lingotion_ file.
+
+![The download dialog with model sizes to choose from](./images/download-actor.png)
+
+You can download the _.lingotion_ file as many times as you need, and share it with your project colleagues within the limits of the Lingotion Terms of Service.
+
+### Download from a Project
+The actors you have ordered can also be downloaded from the project itself. Open the project from the _Projects_ page, select _Actors_ in the left menu, select one or more actors, and click _Download_.
+
+![The project's Actors page with two actors selected](./images/project-actors.png)
+
+Choose the model sizes for each actor and click _Download_.
+
+![The Download selected actors dialog](./images/download-selected-actors.png)
+
+---
 ## Next Steps
 
-After download of the _.lingotion_ files you are ready to start working with Lingotion Thespeon in your game Engine. Follow the setup guide for your engine:
+With your _.lingotion_ file and license key, follow the setup guide for your engine:
 
-- **Unity** — [Lingotion Thespeon Unity Package](https://github.com/Lingotion/lingotion-thespeon-unity)
-- **Unreal** — [Lingotion Thespeon Unreal Plugin](https://github.com/Lingotion/lingotion-thespeon-unreal)
+- **Unreal** - [Lingotion Thespeon Unreal Plugin](https://github.com/Lingotion/lingotion-thespeon-unreal)
+- **Unity** - [Lingotion Thespeon Unity Package](https://github.com/Lingotion/lingotion-thespeon-unity)
+- **Godot** - [Lingotion Thespeon Godot Extension](https://github.com/Lingotion/thespeon-godot) (beta)
+- **Custom engines** - [libthespeon, the Lingotion Thespeon C library and CLI](https://github.com/Lingotion/libthespeon) (beta)
 
-You may also find useful information about Lingotion and the Thespeon Engine on our [website](https://lingotion.com). 
-
-
-
+You can find more about Lingotion Thespeon on our [website](https://www.lingotion.com) and in the [FAQ](https://www.lingotion.com/faq).
